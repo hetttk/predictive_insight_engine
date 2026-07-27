@@ -174,12 +174,6 @@ jupyter
 
 ---
 
-## 🎥 Demo Video
-
-📺 A walkthrough video explaining the implementation and results is available here:
-**[Add your Google Drive / YouTube unlisted link here]**
-
----
 
 ## ✅ Project Checklist
 
@@ -192,16 +186,5 @@ jupyter
 - [x] Bias–variance analysis & learning curves
 - [x] Clean, reproducible, fully-executed notebook
 
----
 
-## 👤 Author
 
-**[Your Name]**
-Junior Data Scientist (Project Submission)
-📧 [your.email@example.com] | 🔗 [LinkedIn](https://linkedin.com/in/your-profile)
-
----
-
-## 📄 License
-
-This project is released under the [MIT License](LICENSE) — free to use for educational purposes.
