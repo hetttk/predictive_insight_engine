@@ -174,7 +174,7 @@ jupyter
 
 ---
 
-
+explanation video:https://drive.google.com/file/d/1O5BvlyUDxpHSTeFhZM_ecq_VofH5d0i0/view?usp=drive_link
 ## ✅ Project Checklist
 
 - [x] Dataset understanding & preprocessing
